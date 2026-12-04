@@ -1,8 +1,8 @@
 # LearningPlaywright4x
 
 A hands-on collection of beginner Playwright examples using TypeScript. The
-examples cover browser tests with Playwright Test, basic assertions, browser
-and page setup, and isolated browser contexts.
+examples cover Playwright Test, browser and page setup, isolated browser
+contexts, and a generated cart login flow.
 
 ## Requirements
 
@@ -130,6 +130,17 @@ assertions.
 Playwright Test that navigates to `https://sdet.live/`. Add an assertion with
 `expect` to verify the behavior you want the test to guarantee.
 
+### 5. A generated cart login flow
+
+`tests/03_Playwright_Codegen/05_TTA_Cart_Codegen.spec.ts` demonstrates
+interacting with the cart login form using locators, clicks, double-clicks,
+keyboard input, and text entry. It checks that an invalid login displays an
+error message, then tries a second set of credentials.
+
+The annotation, browser context/page, and locator-command spec files are
+currently empty placeholders; they are discovered by the test runner but do
+not yet define tests.
+
 ## Project layout
 
 ```text
@@ -140,6 +151,16 @@ tests/
     02_multiple_context.ts
     03_normal_pw.ts
     04_tta-verify.spec.ts
+  02_Test_Annotations/
+    06_TTA_Annotations.spec.ts
+    07_TTA_Describe.spec.ts
+  03_Playwright_Codegen/
+    05_TTA_Cart_Codegen.spec.ts
+  04_BCP_BrowserContextPage/
+    08_BCP_Example.spec.ts
+    09_TTA_Cart_FullHD_iPhone.spec.ts
+  05_Locator_Commands/
+    10_TC_Navigation.spec.ts
 ```
 
 The configuration sets `tests` as the test directory, runs Chromium by
