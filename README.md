@@ -138,8 +138,7 @@ keyboard input, and text entry. It checks that an invalid login displays an
 error message, then tries a second set of credentials.
 
 The annotation, browser context/page, and locator-command spec files are
-currently empty placeholders; they are discovered by the test runner but do
-not yet define tests.
+currently empty placeholders and do not yet define tests.
 
 ## Project layout
 
