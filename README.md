@@ -4,7 +4,7 @@ A hands-on collection of beginner Playwright examples using TypeScript. The
 examples cover Playwright Test, browser and page setup, isolated browser
 contexts, and a generated cart login flow.
 
-Repository: https://github.com/kamthanediksha/LearnJSTSPlayWright4X.git
+Repository: https://github.com/kamthanediksha/LearningPlaywright4x.git
 
 ## Requirements
 
