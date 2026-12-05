@@ -4,6 +4,8 @@ A hands-on collection of beginner Playwright examples using TypeScript. The
 examples cover Playwright Test, browser and page setup, isolated browser
 contexts, and a generated cart login flow.
 
+Repository: https://github.com/kamthanediksha/LearnJSTSPlayWright4X.git
+
 ## Requirements
 
 - Node.js and npm
@@ -130,15 +132,38 @@ assertions.
 Playwright Test that navigates to `https://sdet.live/`. Add an assertion with
 `expect` to verify the behavior you want the test to guarantee.
 
-### 5. A generated cart login flow
+### 5. Browser contexts and viewport configuration
+
+`tests/04_BCP_BrowserContextPage/09_TTA_Cart_FullHD_iPhone.spec.ts`
+demonstrates custom browser contexts for a Full HD desktop viewport and an
+iPhone-style mobile viewport. The desktop example sets the viewport, locale,
+timezone, geolocation, and permissions. The mobile example sets a phone
+viewport, user agent, device scale factor, touch support, and mobile emulation.
+
+### 6. Locator commands and navigation options
+
+`tests/05_Locator_Commands/10_TC_Navigation.spec.ts` demonstrates navigation
+with a custom timeout, load-state wait, and referrer header. It navigates to a
+page containing multiple elements and provides a starting point for locator and
+filter examples.
+
+### 7. Test annotations
+
+The files in `tests/02_Test_Annotations/` demonstrate Playwright annotations,
+including `test.skip()`, `test.fixme()`, `test.slow()`, browser-name checks,
+and `test.describe()` grouping.
+
+### 8. A generated cart login flow
 
 `tests/03_Playwright_Codegen/05_TTA_Cart_Codegen.spec.ts` demonstrates
 interacting with the cart login form using locators, clicks, double-clicks,
 keyboard input, and text entry. It checks that an invalid login displays an
 error message, then tries a second set of credentials.
 
-The annotation, browser context/page, and locator-command spec files are
-currently empty placeholders and do not yet define tests.
+The annotation and browser-context examples demonstrate test lifecycle and
+configuration patterns. `08_BCP_Example.spec.ts` is a standalone browser
+launch example that calls `run()` directly; files that should be discovered by
+the Playwright test runner must contain a `test(...)` block.
 
 ## Project layout
 
