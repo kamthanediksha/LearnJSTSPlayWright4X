@@ -12,6 +12,4 @@ test('Verify the page loaded', async({page})=>{
         )
 
 
-
-
 });
