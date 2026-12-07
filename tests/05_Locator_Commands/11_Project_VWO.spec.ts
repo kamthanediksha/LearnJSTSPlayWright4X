@@ -7,13 +7,13 @@ test('Verify the error message', async({page})=>{
 
     await page.goto("https://app.wingify.com/#/login");
 
-let userInput:Locator =await page.locator("#login-username");
+let userInput:Locator = page.locator("#login-username");
 await userInput.fill("abc@gmail.com");
 
-let passwordInput:Locator= await page.locator("#login-password") ;
+let passwordInput:Locator=  page.locator("#login-password") ;
 await passwordInput.fill("123");
 
-let submitButton:Locator = await page.locator("#js-login-btn");
+let submitButton:Locator =  page.locator("#js-login-btn");
 await submitButton.click();
 
 await page.waitForTimeout(3000);
