@@ -2,7 +2,7 @@
 
 A hands-on collection of beginner Playwright examples using TypeScript. The
 examples cover Playwright Test, browser and page setup, isolated browser
-contexts, and a generated cart login flow.
+contexts, locator and navigation commands, and login flows.
 
 Repository: https://github.com/kamthanediksha/LearningPlaywright4x.git
 
@@ -165,6 +165,14 @@ configuration patterns. `08_BCP_Example.spec.ts` is a standalone browser
 launch example that calls `run()` directly; files that should be discovered by
 the Playwright test runner must contain a `test(...)` block.
 
+### 9. Capturing a VWO login error
+
+`tests/05_Locator_Commands/11_Project_VWO.spec.ts` opens the VWO login page,
+submits sample credentials, and reads the resulting notification text. The
+test logs the message; its example assertion is currently commented out.
+Because this test interacts with a live external site, it requires network
+access and may be affected by changes to that site.
+
 ## Project layout
 
 ```text
@@ -185,6 +193,7 @@ tests/
     09_TTA_Cart_FullHD_iPhone.spec.ts
   05_Locator_Commands/
     10_TC_Navigation.spec.ts
+    11_Project_VWO.spec.ts
 ```
 
 The configuration sets `tests` as the test directory, runs Chromium by
