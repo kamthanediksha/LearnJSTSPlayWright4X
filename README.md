@@ -4,7 +4,7 @@ A hands-on collection of beginner Playwright examples using TypeScript. The
 examples cover Playwright Test, browser and page setup, isolated browser
 contexts, locator and navigation commands, and login flows.
 
-Repository: https://github.com/kamthanediksha/LearningPlaywright4x.git
+Repository: https://github.com/kamthanediksha/LearnJSTSPlayWright4X.git
 
 ## Requirements
 
@@ -173,6 +173,14 @@ test logs the message; its example assertion is currently commented out.
 Because this test interacts with a live external site, it requires network
 access and may be affected by changes to that site.
 
+### 10. Filling the Wingify free-trial form
+
+`tests/05_Locator_Commands/Project_Wingify.spec.ts` opens the Wingify
+free-trial page, enters an email address, checks the marketing and GDPR
+consent boxes, and submits the form. It currently waits after submission but
+does not assert a result. The test uses a live external site, so it requires
+network access and may be affected by changes to that site.
+
 ## Project layout
 
 ```text
@@ -194,6 +202,7 @@ tests/
   05_Locator_Commands/
     10_TC_Navigation.spec.ts
     11_Project_VWO.spec.ts
+    Project_Wingify.spec.ts
 ```
 
 The configuration sets `tests` as the test directory, runs Chromium by
